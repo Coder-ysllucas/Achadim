@@ -1,9 +1,7 @@
-"""Transforma as lojas da SerpApi no formato que o site vai usar."""
 import re
 
 
 def _valor(texto):
-    """'R$ 1.899,99' -> 1899.99; None se não houver número."""
     achado = re.search(r"\d[\d.]*(,\d{2})?", texto or "")
     if not achado:
         return None
@@ -11,7 +9,6 @@ def _valor(texto):
 
 
 def normalizar(lojas):
-    """Ofertas ordenadas pelo total. No Brasil, 'price' veio como parcela."""
     ofertas = []
     for loja in lojas:
         total = loja.get("extracted_total") or _valor(loja.get("total"))
