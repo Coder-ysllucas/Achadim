@@ -77,7 +77,8 @@ npx wrangler secret put SERPAPI_API_KEY
 ## Estrutura
 
 ```
-├── public/          # página e imagens
+├──                  # imagens
+├── public/          # página
 ├── src/
 │   ├── app.py       # API, cache e limites
 │   ├── filtro.py    # filtro dos resultados
