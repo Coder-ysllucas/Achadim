@@ -4,9 +4,7 @@ Comparador de preços: você digita um produto (ex.: “placa de vídeo RTX 3050
 
 **Acesse:** https://achadim.lz21salles.workers.dev/
 
-<!-- Salve uma captura em docs/tela.png e apague os marcadores de comentário
-![Tela de resultados do Achadim](docs/tela.png)
--->
+<img width="1900" height="905" alt="tela" src="https://github.com/user-attachments/assets/565d8945-f307-40bf-890a-2155b5ebdda1" />
 
 ## Funcionalidades
 
