@@ -1,0 +1,8 @@
+{
+  "name": "achadim",
+  "main": "src/worker.py",
+  "compatibility_date": "2026-12-19",
+  "compatibility_flags": ["python_workers"],
+  "assets": { "directory": "./public/" },
+  "kv_namespaces": [{ "binding": "CACHE", "id": "5133dfb73aed48bcb04ce292bf89034d" }]
+}

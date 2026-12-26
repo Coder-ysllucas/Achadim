@@ -1,0 +1,9 @@
+.env
+.dev.vars*
+.venv/
+.wrangler/
+.venv-workers/
+python_modules/
+node_modules/
+__pycache__/
+Comparador_contexto.md
